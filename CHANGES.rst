@@ -7,6 +7,12 @@
 Changes
 =======
 
+Version v4.1.1 (released 2026-12-08)
+
+- build: bump min required Python to 3.11
+- fix: remove badge images from README.rst
+- fix: additional background indices in the comparison
+
 Version v4.1.0 (released 2026-11-19)
 
 - fix: exclude system indices
